@@ -69,7 +69,6 @@ class Main {
 
         Solution solution = new Solution();
 
-        System.out.println(Arrays.toString(solution.twoSumBruteForce(nums, target)));
         System.out.println(Arrays.toString(solution.twoSumHashMap(nums, target)));
         System.out.println(Arrays.toString(solution.twoSumTwoPointers(nums, target)));
     }
