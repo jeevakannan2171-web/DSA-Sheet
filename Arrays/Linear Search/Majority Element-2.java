@@ -10,6 +10,8 @@ The answer can contain at most 2 elements.
 Better Solution:  TC : O(N)	 SC:O(N)
 Use a HashMap to store the frequency of each element and identify elements appearing more than N/3 times.
 
+
+
 Optimal Solution:  TC : O(N)	 SC:O(1)
 
 Extended Boyer-Moore Voting Algorithm

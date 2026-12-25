@@ -20,6 +20,7 @@ Generate all possible contiguous subarrays and calculate their sums using two lo
 Maintain a variable maxSum to store the maximum sum encountered.
 
 
+
 Optimal Approach – Kadane's Algorithm TC: O(N)
 
 1. Initialize sum = 0 and maxSum = Integer.MIN_VALUE.

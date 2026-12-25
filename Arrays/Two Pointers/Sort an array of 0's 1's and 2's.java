@@ -5,6 +5,11 @@ Sort an Array of 0's, 1's and 2's'
 
 Problem: Given an array containing only 0, 1, and 2, sort the array in ascending order without using a built-in sorting function.
 
+Better Approach :
+
+Use Hashmap to store the count and create a new array and place zeros, ones and twos
+
+
 Optimal Approach - Dutch National Flag Algorithm
 O(N) time | O(1) space
 
